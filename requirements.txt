@@ -1,0 +1,8 @@
+streamlit
+opencv-python
+pytesseract
+pillow
+scikit-learn
+numpy
+pyttsx3
+PyPDF2
